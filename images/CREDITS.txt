@@ -1,0 +1,83 @@
+TasteHaven dish photo credits
+=============================
+
+All photos come from Wikimedia Commons under free licenses that allow reuse with attribution.
+They were resized to 800 px wide. CC BY-SA photos remain under CC BY-SA.
+
+pork-adobo.jpg
+  Title:   Pork Adobo with Sinangag.jpg
+  Author:  pulaw
+  License: CC BY 2.0
+  Source:  https://commons.wikimedia.org/wiki/File:Pork_Adobo_with_Sinangag.jpg
+
+chicken-inasal.jpg
+  Title:   Chicken inasal (Philippines).jpg
+  Author:  Obsidian Soul
+  License: CC BY-SA 4.0
+  Source:  https://commons.wikimedia.org/wiki/File:Chicken_inasal_(Philippines).jpg
+
+crispy-liempo.jpg
+  Title:   Grilled Pork Liempo with Rice.jpg
+  Author:  Ralff Nestor Nacor
+  License: CC BY-SA 4.0
+  Source:  https://commons.wikimedia.org/wiki/File:Grilled_Pork_Liempo_with_Rice.jpg
+
+beef-tapa.jpg
+  Title:   Beef tapa.jpg
+  Author:  Aerous
+  License: CC BY-SA 4.0
+  Source:  https://commons.wikimedia.org/wiki/File:Beef_tapa.jpg
+
+longsilog.jpg
+  Title:   Skinless Longsilog in Taichung.jpg
+  Author:  Ralff Nestor Nacor
+  License: CC BY-SA 4.0
+  Source:  https://commons.wikimedia.org/wiki/File:Skinless_Longsilog_in_Taichung.jpg
+
+bangsilog.jpg
+  Title:   Daing na bangus with egg and rice.jpg
+  Author:  Aerous
+  License: CC BY-SA 4.0
+  Source:  https://commons.wikimedia.org/wiki/File:Daing_na_bangus_with_egg_and_rice.jpg
+
+pancit-palabok.jpg
+  Title:   Pancit Palabok 2.jpg
+  Author:  Charles Haynes
+  License: CC BY-SA 2.0
+  Source:  https://commons.wikimedia.org/wiki/File:Pancit_Palabok_2.jpg
+
+sinigang-na-baboy.jpg
+  Title:   Sinigang na Baboy with Taro.jpg
+  Author:  MarvinBikolano
+  License: CC BY-SA 4.0
+  Source:  https://commons.wikimedia.org/wiki/File:Sinigang_na_Baboy_with_Taro.jpg
+
+lumpiang-shanghai.jpg
+  Title:   Lumpiang Shanghai sa Bilao.jpg
+  Author:  ShmilyDigital
+  License: CC BY-SA 4.0
+  Source:  https://commons.wikimedia.org/wiki/File:Lumpiang_Shanghai_sa_Bilao.jpg
+
+tokwat-baboy.jpg
+  Title:   Tokwa't baboy.jpg
+  Author:  Arthrob1
+  License: CC BY-SA 4.0
+  Source:  https://commons.wikimedia.org/wiki/File:Tokwa%27t_baboy.jpg
+
+iced-tea.jpg
+  Title:   NCI iced tea.jpg
+  Author:  Renee Comet (photographer)
+  License: Public domain
+  Source:  https://commons.wikimedia.org/wiki/File:NCI_iced_tea.jpg
+
+calamansi-juice.jpg
+  Title:   KALAMANSI EXTRACT WITH MUSCOVADO HONEY PANGASINAN.jpg
+  Author:  Elmer Centeno Guevarra
+  License: CC BY-SA 4.0
+  Source:  https://commons.wikimedia.org/wiki/File:KALAMANSI_EXTRACT_WITH_MUSCOVADO_HONEY_PANGASINAN.jpg
+
+halo-halo.jpg
+  Title:   Halo halo1.jpg
+  Author:  bingbing from Quezon City, Philippines
+  License: CC BY 2.0
+  Source:  https://commons.wikimedia.org/wiki/File:Halo_halo1.jpg

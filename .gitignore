@@ -1,0 +1,13 @@
+# build output
+out/
+bin/
+*.class
+
+# dev snapshots (copies live in docs/screenshots)
+snapshots/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+*.iml
