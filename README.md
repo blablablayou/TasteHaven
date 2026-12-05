@@ -105,9 +105,8 @@ TasteHaven/
 │       ├── dialog/  HiddenLoginDialog, OrderPlacedDialog, ReceiptDialog
 │       └── ui/      MainFrame (CardLayout), CustomerOrderPanel, ManagerPanel, CashierPanel
 ├── test/com/restaurant/
-│   ├── BackendSelfTest.java               47 checks on rules, numbering, bill math, export
-│   └── UiSnapshot.java                    dev tool: renders each screen to PNG
-└── docs/                                  design notes, plan, screenshots
+│   └── BackendSelfTest.java               47 checks on rules, numbering, bill math, export
+└── docs/                                  screenshots and the presentation
 ```
 
 **How the layers connect:** the UI calls only the services. The services read and write
